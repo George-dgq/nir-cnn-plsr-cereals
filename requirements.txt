@@ -1,0 +1,9 @@
+# Versions used for the results in the paper (Python 3.12.3).
+numpy==2.1.2
+pandas==2.3.0
+scipy==1.15.3
+scikit-learn==1.7.0
+xgboost==3.0.2
+# The results were produced with the CUDA 12.8 build (2.7.0+cu128); install the build for your CUDA version.
+torch==2.7.0
+joblib
