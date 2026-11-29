@@ -256,10 +256,10 @@ The split files are in `results/splits/<dataset>/`: one `split_r<repeat>_f<fold>
   `python code/grouped_bootstrap_ci.py --selftest`, `python code/compare_models_cv.py --demo`,
   `python code/make_outer_splits.py --demo`.
 
-## Deposited files
+## Split files
 
-The sample identifiers of every outer and inner split, the configuration selected in each outer split and
-the out-of-fold predictions: *link to be added*.
+`splits/` holds one file per dataset with the role of every sample (inner_train, inner_val or outer_test)
+in every outer split; see `splits/README.md`. These are the frozen splits used by every model and experiment.
 
 ## Contact
 
