@@ -1,9 +1,9 @@
-# One-dimensional CNNs and PLSR for near-infrared prediction of protein and moisture in cereal grains
+# One-dimensional CNNs versus PLSR for near-infrared prediction of protein and moisture in cereal grains
 
 Code for the paper
 
-> Deng, G., Chi, W., Yu, P., Wu, F.-X. *One-dimensional CNNs as an alternative to PLSR for near-infrared
-> prediction of protein and moisture in cereal grains: a benchmark on unseen harvest years.*
+> Deng, G., Chi, W., Yu, P., Wu, F.-X. *One-dimensional CNNs versus PLSR for near-infrared
+> prediction of protein and moisture in cereal grains*
 > Manuscript under review. The full reference will be added here.
 
 The code compares partial least squares regression (PLSR), support vector regression (SVR), XGBoost and
